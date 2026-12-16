@@ -3,8 +3,18 @@
 LING5006 計算語言學與語言學概論期末專案
 師大華語系碩一　邱珮慈（61584001I）
 
-- 互動網站：https://chiuryan2002-stack.github.io/yqjl-bert/
-- 學習 App「學而時習」：https://chiuryan2002-stack.github.io/xueershixi/
+## 繳交檔案
+
+- 📄 [書面報告（PDF）](./期末專案書面報告/期末書面報告_邱珮慈.pdf)
+- 📊 [課堂簡報（PDF）](./期末專案簡報/期末簡報_邱珮慈.pdf)
+- 📝 [期末專案提案（PDF）](./期末專案提案/期末專案提案_邱珮慈.pdf)
+- 💻 [分析程式（Colab 筆記本）](https://github.com/chiuryan2002-stack/final-project-115-1/blob/main/code/analysis/原前舊老_完整重跑_v3.ipynb)
+- 📁 [全部程式碼與結果](https://github.com/chiuryan2002-stack/final-project-115-1/tree/main/code)
+
+## 線上成果
+
+- 🌐 互動網站：https://chiuryan2002-stack.github.io/yqjl-bert/
+- 📱 學習 App「學而時習」：https://chiuryan2002-stack.github.io/xueershixi/
 
 ## 研究問題
 
